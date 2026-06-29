@@ -1,6 +1,6 @@
-<img width="1332" height="747" alt="3" src="https://github.com/user-attachments/assets/105da3da-0aab-41c6-84ee-93a9ecbd9917" />
-<img width="1332" height="747" alt="2" src="https://github.com/user-attachments/assets/46aa4a62-c9d1-4e75-86c9-961cca50468a" />
 <img width="1331" height="751" alt="1" src="https://github.com/user-attachments/assets/418b3782-1da4-47fd-8806-8a9c5458e343" />
+<img width="1332" height="747" alt="2" src="https://github.com/user-attachments/assets/46aa4a62-c9d1-4e75-86c9-961cca50468a" />
+<img width="1332" height="747" alt="3" src="https://github.com/user-attachments/assets/105da3da-0aab-41c6-84ee-93a9ecbd9917" />
 <img width="1332" height="748" alt="4" src="https://github.com/user-attachments/assets/bb82b09d-b7e0-48f5-9e3a-3295b702f05b" />
 # Панель мониторинга продаж и логистики (Power BI)
 
